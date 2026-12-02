@@ -4,10 +4,7 @@
 
 This is the repository containing all setup scripts and resources to install a Cloudogu EcoSystem MultiNode.
 
-<a href="https://docs.cloudogu.com/"><img src="https://my.cloudogu.com/images/icons/docsIcon.svg" width="50">
-Documentation</a>
-<a href="https://community.cloudogu.com/c/cloudogu-ecosystem/18"><img src="https://my.cloudogu.com/images/icons/talkIcon.svg" width="50">
-Community</a>
+For help, you can have a look at our [documentation](https://docs.cloudogu.com/).
 
 ## Quick start
 

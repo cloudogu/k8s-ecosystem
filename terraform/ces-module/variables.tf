@@ -216,7 +216,7 @@ variable "default_dogu" {
 }
 
 variable "cas_oidc_config" {
-  description = "Configuration of an external cas oidc authenticator. For more information [see here](https://docs.cloudogu.com/en/docs/dogus/cas/operations/Configure_OIDC_Provider/)"
+  description = "Configuration of an external cas oidc authenticator. For more information [see here](https://docs.cloudogu.com/en/ecosystem/operations-manual/dogus/cas/v/latest/configure_oidc_provider)"
   type = object({
     enabled             = string
     discovery_uri       = string

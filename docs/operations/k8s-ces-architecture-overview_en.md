@@ -11,7 +11,7 @@ The single- and multi-node variants of Cloudogu EcoSystems share these structura
 - Dogu applications run as Docker containers
 - [`dogu.json`](https://github.com/cloudogu/dogu-development-docs/blob/main/docs/core/compendium_en.md) describes necessary dependencies and the inner structure of a Dogu application
 - The basic access to the local EcoSystem Registry as well as its content structure does not change
-- The setup allows an "unattended" installation using [`setup.json`](https://docs.cloudogu.com/de/docs/system-components/ces-setup/operations/setup-json/)
+- The setup allows an "unattended" installation using [`setup.json`](https://classic-docs.cloudogu.com/en/docs/system-components/ces-setup/operations/setup-json/)
 
 ## Overview of Kubernetes-specific components
 
@@ -79,4 +79,4 @@ The single-node variant of the Cloudogu EcoSystem is based on a _virtual machine
 
 The multi-node variant of the Cloudogu EcoSystem, on the other hand, is based on _Kubernetes clusters_. This circumstance complicates the general possibility of deploying OS packages on the individual Kubernetes nodes, as each cluster could be built differently.
 
-Therefore, it is **not intended** to apply Cloudogu operating system packages to a Kubernetes Cloudogu EcoSystem. In particular, this applies to the `packages` section of the [Blueprint Mechanism](https://docs.cloudogu.com/de/docs/system-components/cesapp/operations/blueprint_upgrade/#property-packages) to.
+Therefore, it is **not intended** to apply Cloudogu operating system packages to a Kubernetes Cloudogu EcoSystem. In particular, this applies to the `packages` section of the [Blueprint Mechanism](https://classic-docs.cloudogu.com/en/docs/system-components/cesapp/operations/blueprint_upgrade/#property-packages) to.

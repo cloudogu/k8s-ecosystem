@@ -17,7 +17,7 @@ Die Single- und Multi-Node-Varianten des Cloudogu EcoSystems teilen sich diese s
   nötige Abhängigkeiten und den inneren Aufbau einer Dogu-Applikation
 - Der grundsätzliche Zugang zur lokalen EcoSystem-Registry als auch deren inhaltlicher Aufbau ändert sich nicht
 - Das Setup ermöglicht eine "unattended" Installation mittels [
-  `setup.json`](https://docs.cloudogu.com/de/docs/system-components/ces-setup/operations/setup-json/)
+  `setup.json`](https://classic-docs.cloudogu.com/de/docs/system-components/ces-setup/operations/setup-json/)
 
 ## Übersicht über Kubernetes-spezifische Komponenten
 
@@ -104,7 +104,7 @@ unterschiedlich aufgebaut sein könnte.
 
 Daher ist es **nicht vorgesehen**, Cloudogu-Betriebssystempakete auf ein Kubernetes Cloudogu EcoSystem anzuwenden. Dies
 betrifft insbesondere den Abschnitt `packages`
-des [Blueprint-Mechanismus](https://docs.cloudogu.com/de/docs/system-components/cesapp/operations/blueprint_upgrade/#property-packages)
+des [Blueprint-Mechanismus](https://classic-docs.cloudogu.com/de/docs/system-components/cesapp/operations/blueprint_upgrade/#property-packages)
 zu.
 
  

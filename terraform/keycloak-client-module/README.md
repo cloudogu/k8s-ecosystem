@@ -3,7 +3,7 @@
 This is a Terraform module for managing a Keycloak instance to be used with a CES for a federated login. 
 The module uses a service account client to create a new Keycloak client for the ecosystem. This client is 
 given to the CAS to integrate the keycloak login into the ecosystem. Learn how to configure the CAS 
-[here](https://docs.cloudogu.com/en/docs/dogus/cas/operations/Configure_OIDC_Provider/).
+[here](https://docs.cloudogu.com/en/ecosystem/operations-manual/dogus/cas/v/latest/configure_oidc_provider).
 
 ## Create Keycloak Service Account Client
 
